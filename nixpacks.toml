@@ -1,0 +1,6 @@
+# Railway builds with Nixpacks. Pin Node 22 here (part of the triple-pin:
+# nixpacks.toml + .nvmrc + package.json "engines"). Nixpacks auto-detects the
+# npm build: install -> `npm run build` -> `npm start`. Do NOT set PORT here or
+# in code — Railway injects it and the server binds process.env.PORT.
+[phases.setup]
+nixPkgs = ["nodejs_22"]
